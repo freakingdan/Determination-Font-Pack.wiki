@@ -10,6 +10,6 @@
 > ~~On the main menu, just click the little folder on the center-right (or the bottom-right if you have a mod that modifies the "More Games" button) and just drag the pack into the "Applied" tab, And it's done<br><br>You just installed DFP!~~
 
 > [!IMPORTANT]
-> As of `v1.8.0` of the Texture Loader mod, They have been updated to move the entire texture pack selector to the Graphics option in the settings itself
+> As of `v1.8.0` of the Texture Loader mod, They have been updated to move the entire texture pack selector to the Graphics option in the vanilla GD settings itself so consider this tutorial useless
 
 Hopefully it doesn't confuse you, the reader.<br>If you have issues though, you can just submit an issue in the "[Issues](https://github.com/freakingdan/Determination-Font-Pack/issues/)” tab.
